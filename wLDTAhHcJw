@@ -1,0 +1,17 @@
+```python
+import random
+
+options = ['A', 'B', 'C', 'D']
+
+for _ in range(10):
+    random_choice = random.choice(options)
+    print(f"Random choice: {random_choice}")
+
+numbers = [1, 2, 3, 4, 5]
+
+random.shuffle(numbers)
+print(f"Shuffled numbers: {numbers}")
+
+random_number = random.randint(1, 100)
+print(f"Random number between 1 and 100: {random_number}")
+```
